@@ -4,6 +4,6 @@ Welcome to the masterR wiki!
 
 [[精华]]
 
-[[问题]]
+[[问题讨论]]
 
 ## 贡献列表：
